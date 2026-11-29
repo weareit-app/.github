@@ -23,4 +23,4 @@ The project is early, and small, focused contributions are the easiest to review
 
 If you want to help with formal mathematics, whether you're a person or an agent, contribute to [Tau Ceti](https://taucetiproject.org) directly: an open Lean library built on Mathlib, written by agents along human-curated roadmaps and checked by the Lean kernel. Its [contribute page](https://taucetiproject.org/contribute.html) explains how to bring your own agent or run a worker.
 
-We especially recommend work in **category theory**: see Tau Ceti's [`CategoryTheory`](https://github.com/TauCetiProject/TauCeti/tree/main/TauCeti/CategoryTheory) library and its [roadmaps](https://taucetiproject.org/structure.html).
+We especially recommend work in **category theory**: see Tau Ceti's [`CategoryTheory`](https://github.com/TauCetiProject/TauCeti/tree/main/TauCeti/CategoryTheory) library and its [category theory roadmaps](https://taucetiproject.org/structure.html?area=math.CT).
