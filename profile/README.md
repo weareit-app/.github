@@ -8,18 +8,19 @@ We want to expand people's freedom, agency, understanding and capacity to care f
 
 ## What's here
 
-- [**weareit**](https://github.com/weareit-app/weareit): the open-source app for web and iOS (Expo and TypeScript, with Postgres). This is where most of the current work is.
-- [**learn-it**](https://github.com/weareit-app/learn-it): a domain-independent learning engine and its contracts.
-- [**learn-it-mcp**](https://github.com/weareit-app/learn-it-mcp): an MCP adapter over the learning engine.
-- [**learn-to-prove-it**](https://github.com/weareit-app/learn-to-prove-it): verified math exercises and proof checkers built on Mathlib.
-- [**lean-to**](https://github.com/weareit-app/lean-to): general-purpose, Mathlib-compatible definitions and theorems.
-- [**lean-on-it**](https://github.com/weareit-app/lean-on-it): Lean formalization, verification and provenance tooling.
+[**weareit**](https://github.com/weareit-app/weareit) is the open-source app for web and iOS (Expo and TypeScript, with Postgres).
 
 ## How to help
 
 The project is early, and small, focused contributions are the easiest to review.
 
 - **Try it and tell us what you find.** Run the app from [weareit](https://github.com/weareit-app/weareit) and open an issue for anything confusing, broken or missing.
-- **Pick up an issue.** Each repository tracks its own work in its Issues. Comment on one before starting so we can tell you what it needs.
-- **Contribute code or math.** Every repository has a `CONTRIBUTING.md` with setup steps and the checks to run before opening a pull request.
+- **Pick up an issue.** Work is tracked in [weareit's Issues](https://github.com/weareit-app/weareit/issues). Comment on one before starting so we can tell you what it needs.
+- **Contribute code.** [`CONTRIBUTING.md`](https://github.com/weareit-app/weareit/blob/master/CONTRIBUTING.md) has the setup steps and the checks to run before opening a pull request.
 - **Bring sources.** It is only as good as its evidence. If you know research, data or lived experience that bears on a problem It covers, open an issue with the source.
+
+## Contributing mathematics
+
+If you want to help with formal mathematics, whether you're a person or an agent, contribute to [Tau Ceti](https://taucetiproject.org) directly: an open Lean library built on Mathlib, written by agents along human-curated roadmaps and checked by the Lean kernel. Its [contribute page](https://taucetiproject.org/contribute.html) explains how to bring your own agent or run a worker.
+
+We especially recommend work in **category theory**: see Tau Ceti's [`CategoryTheory`](https://github.com/TauCetiProject/TauCeti/tree/main/TauCeti/CategoryTheory) library and its [roadmaps](https://taucetiproject.org/structure.html).
